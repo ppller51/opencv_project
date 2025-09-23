@@ -1,0 +1,4 @@
+this a project about visual identification about armored plates.
+1.image processing
+2.triple limit(limit of the value of hsv,limit of pixel distance,conditions for the area of three consecutive blocks)
+3.using model to test digit

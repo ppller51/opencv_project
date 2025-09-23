@@ -1,0 +1,3 @@
+/home/pl/propropro/build/CMakeFiles/main.dir
+/home/pl/propropro/build/CMakeFiles/edit_cache.dir
+/home/pl/propropro/build/CMakeFiles/rebuild_cache.dir
